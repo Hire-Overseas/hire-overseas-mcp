@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Hire-Overseas/hire-overseas-mcp",
   "title": "Hire Overseas",
-  "description": "Search remote professionals in the Philippines, Latin America and Africa; request introductions.",
-  "version": "0.3.1",
+  "description": "Search vetted remote talent in the Philippines, Latin America and Africa; salary ballparks, r\u00e9sum\u00e9s, intros and booking.",
+  "version": "0.4.0",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/Hire-Overseas/hire-overseas-mcp/main/.claude-plugin/icon.png",

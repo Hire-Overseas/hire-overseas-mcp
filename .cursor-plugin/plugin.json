@@ -1,0 +1,29 @@
+{
+  "name": "hire-overseas",
+  "displayName": "Hire Overseas",
+  "version": "0.4.0",
+  "description": "Describe a role and get matching anonymized candidates from 78k vetted remote professionals in the Philippines, LATAM and Africa, with pricing and intros.",
+  "author": {
+    "name": "Hire Overseas"
+  },
+  "publisher": "Hire Overseas",
+  "homepage": "https://www.hireoverseas.com",
+  "repository": "https://github.com/Hire-Overseas/hire-overseas-mcp",
+  "license": "MIT",
+  "keywords": [
+    "hiring",
+    "recruiting",
+    "offshore",
+    "remote",
+    "talent",
+    "staffing"
+  ],
+  "category": "Productivity",
+  "tags": [
+    "Business",
+    "HR & recruiting"
+  ],
+  "logo": ".github/logo-400.png",
+  "skills": "skills",
+  "mcpServers": ".cursor-plugin/mcp.json"
+}

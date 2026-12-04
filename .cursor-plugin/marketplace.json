@@ -1,0 +1,16 @@
+{
+  "name": "hire-overseas",
+  "owner": {
+    "name": "Hire Overseas"
+  },
+  "metadata": {
+    "description": "Find vetted remote talent in the Philippines, Latin America and Africa."
+  },
+  "plugins": [
+    {
+      "name": "hire-overseas",
+      "source": "./",
+      "description": "Find vetted remote talent in the Philippines, Latin America and Africa."
+    }
+  ]
+}

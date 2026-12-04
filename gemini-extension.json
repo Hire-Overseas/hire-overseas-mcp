@@ -1,0 +1,16 @@
+{
+  "name": "hire-overseas",
+  "version": "0.4.0",
+  "description": "Describe a role and get matching anonymized candidates from 78k vetted remote professionals in the Philippines, LATAM and Africa, with pricing and intros.",
+  "mcpServers": {
+    "hire-overseas": {
+      "url": "https://api.hireoverseas.com/mcp/app",
+      "type": "http",
+      "description": "Find vetted remote talent in the Philippines, Latin America and Africa.",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

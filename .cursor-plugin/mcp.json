@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hire-overseas": {
+      "url": "https://api.hireoverseas.com/mcp/app"
+    }
+  }
+}

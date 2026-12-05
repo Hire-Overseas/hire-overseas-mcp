@@ -1,5 +1,7 @@
 # Hire Overseas MCP
 
+[![Hire Overseas MCP connector](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/hire-overseas-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/hire-overseas-mcp)
+
 Let your AI assistant find remote talent for you. This connects Claude, ChatGPT, Cursor and other MCP clients to [Hire Overseas](https://www.hireoverseas.com)'s pool of remote professionals in the Philippines, Latin America and Africa.
 
 **Server URL:** `https://api.hireoverseas.com/mcp` (Streamable HTTP, no account or key needed)

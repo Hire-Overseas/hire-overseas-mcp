@@ -1,7 +1,7 @@
 {
   "name": "hire-overseas",
   "displayName": "Hire Overseas",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Describe a role and get matching anonymized candidates from 78k vetted remote professionals in the Philippines, LATAM and Africa, with pricing and intros.",
   "author": {
     "name": "Hire Overseas"
@@ -23,7 +23,6 @@
     "Business",
     "HR & recruiting"
   ],
-  "logo": ".github/logo-400.png",
   "skills": "skills",
   "mcpServers": ".cursor-plugin/mcp.json"
 }

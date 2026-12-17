@@ -3,16 +3,7 @@
   "name": "io.github.Hire-Overseas/hire-overseas-mcp",
   "title": "Hire Overseas",
   "description": "Find vetted remote talent in the Philippines, Latin America and Africa; pricing, r\u00e9sum\u00e9s and intros.",
-  "version": "0.4.0",
-  "icons": [
-    {
-      "src": "https://raw.githubusercontent.com/Hire-Overseas/hire-overseas-mcp/main/.claude-plugin/icon.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "1024x1024"
-      ]
-    }
-  ],
+  "version": "0.4.1",
   "repository": {
     "url": "https://github.com/Hire-Overseas/hire-overseas-mcp",
     "source": "github"

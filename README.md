@@ -1,7 +1,5 @@
 # Hire Overseas MCP
 
-[![Hire Overseas MCP connector](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/hire-overseas-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/hire-overseas-mcp)
-
 Let your AI assistant find remote talent for you. This connects Claude, ChatGPT, Cursor and other MCP clients to [Hire Overseas](https://www.hireoverseas.com)'s pool of remote professionals in the Philippines, Latin America and Africa.
 
 **Server URL:** `https://api.hireoverseas.com/mcp` (Streamable HTTP, no account or key needed)
@@ -12,7 +10,7 @@ Ask things like:
 - "I need an SDR with B2B SaaS cold-calling experience who can work US hours."
 - "Show me executive assistants in Latin America with 5+ years of experience."
 - "What does a senior bookkeeper in the Philippines cost, and how much would I save versus a US hire?"
-- "Here's our job description: https://… Who fits?"
+- "Here's our job description — who fits?"
 
 ## Tools
 
@@ -32,7 +30,7 @@ Ask things like:
 
 ## Tool reference
 
-Transport: MCP Streamable HTTP at `https://api.hireoverseas.com/mcp`. No account or key. Tools return JSON as text, plus structured content and an MCP Apps widget (`ui://hire-overseas/candidates.html`) for search results.
+Transport: MCP Streamable HTTP at `https://api.hireoverseas.com/mcp`. No account or key required. Tools return JSON as text, plus structured content and an interactive candidate card view for search results.
 
 | Tool | Class | Side effects |
 | --- | --- | --- |
@@ -45,8 +43,6 @@ Transport: MCP Streamable HTTP at `https://api.hireoverseas.com/mcp`. No account
 
 No tool moves money. `delete_saved_search` only deletes your own saved search.
 
-Gated tools take the `lead_token` that `verify_email` returns; pass it for the rest of the conversation.
-
 ## Errors and limits
 
 Errors come back as a tool result with `isError: true` and an `error` message. Anonymous callers are limited to 10 requests a minute and 100 a day per IP address; over the limit, tools return an error with `retryAfterSeconds`. Identical searches within 10 minutes return the cached result. Candidate references are only valid on this server.
@@ -57,46 +53,9 @@ Profiles show a first name, country, timezone, skills, experience and work histo
 
 Full notice: [api.hireoverseas.com/mcp/privacy](https://api.hireoverseas.com/mcp/privacy)
 
-## Install
+## Connecting
 
-### Claude Code
-
-```
-/plugin marketplace add Hire-Overseas/hire-overseas-mcp
-/plugin install hire-overseas@hire-overseas
-```
-
-This adds the server and a skill that scopes the role before searching. For the server alone:
-
-```
-claude mcp add --transport http hire-overseas https://api.hireoverseas.com/mcp
-```
-
-### Claude (claude.ai and desktop)
-
-Settings → Connectors → Add custom connector → paste `https://api.hireoverseas.com/mcp`.
-
-### ChatGPT
-
-Settings → Apps & Connectors → Advanced → turn on Developer mode, then Create and paste `https://api.hireoverseas.com/mcp` with no authentication.
-
-### Grok
-
-At [grok.com/connectors](https://grok.com/connectors), choose New Connector → Custom and enter `https://api.hireoverseas.com/mcp`.
-
-### Cursor, VS Code and other MCP clients
-
-```json
-{
-  "mcpServers": {
-    "hire-overseas": { "url": "https://api.hireoverseas.com/mcp" }
-  }
-}
-```
-
-### APIs (Anthropic, OpenAI, xAI)
-
-Pass the URL as a remote MCP server in the request's tools. No authorization token is required.
+Install Hire Overseas from the Claude or ChatGPT directory, or add `https://api.hireoverseas.com/mcp` as a remote Streamable HTTP MCP server in any MCP-compatible client.
 
 ## Limits
 

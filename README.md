@@ -1,5 +1,7 @@
 # Hire Overseas MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hire-overseas-hire-overseas-mcp-03c66ee4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hire-overseas-hire-overseas-mcp-03c66ee4)
+
 Let your AI assistant find remote talent for you. This connects Claude, ChatGPT, Cursor and other MCP clients to [Hire Overseas](https://www.hireoverseas.com)'s pool of remote professionals in the Philippines, Latin America and Africa.
 
 **Server URL:** `https://api.hireoverseas.com/mcp` (Streamable HTTP, no account or key needed)
